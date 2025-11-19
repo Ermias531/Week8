@@ -1,0 +1,7 @@
+C:\Users\23676150\Desktop\GitHub\Week8-Greedy_Algos\Week8-GreedyAlgos\Week8-GreedyAlgos\bin\Debug\Week8-GreedyAlgos.exe.config
+C:\Users\23676150\Desktop\GitHub\Week8-Greedy_Algos\Week8-GreedyAlgos\Week8-GreedyAlgos\bin\Debug\Week8-GreedyAlgos.exe
+C:\Users\23676150\Desktop\GitHub\Week8-Greedy_Algos\Week8-GreedyAlgos\Week8-GreedyAlgos\bin\Debug\Week8-GreedyAlgos.pdb
+C:\Users\23676150\Desktop\GitHub\Week8-Greedy_Algos\Week8-GreedyAlgos\Week8-GreedyAlgos\obj\Debug\Week8-GreedyAlgos.csproj.AssemblyReference.cache
+C:\Users\23676150\Desktop\GitHub\Week8-Greedy_Algos\Week8-GreedyAlgos\Week8-GreedyAlgos\obj\Debug\Week8-GreedyAlgos.csproj.CoreCompileInputs.cache
+C:\Users\23676150\Desktop\GitHub\Week8-Greedy_Algos\Week8-GreedyAlgos\Week8-GreedyAlgos\obj\Debug\Week8-GreedyAlgos.exe
+C:\Users\23676150\Desktop\GitHub\Week8-Greedy_Algos\Week8-GreedyAlgos\Week8-GreedyAlgos\obj\Debug\Week8-GreedyAlgos.pdb
